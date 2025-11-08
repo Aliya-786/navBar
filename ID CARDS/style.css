@@ -1,0 +1,33 @@
+/* *, body, html{
+    box-sizing : border-box;
+    padding: 50px;
+    margin: 50px;
+} */
+ ul{
+    text-align: left;
+ }
+ div{
+    text-align:center ;
+ }
+.profile-card {
+    width: 45%;
+    height: 75vh;
+    background-color: rgb(186, 186, 59);
+}
+.profile-box
+{
+    background-color: rgb(108, 108, 143);
+    background-position: right;
+}
+.contact-container{
+    background-color: chocolate;
+    width: 500px;
+    height: 300px;
+     padding: 10px; 
+    margin: 20px;
+        border-radius: 10%;
+
+}
+h1{
+    background-color:beige;
+}

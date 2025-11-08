@@ -1,0 +1,95 @@
+* {
+  margin: 2px;
+  padding: auto;
+  box-sizing: border-box;
+  font-family:sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: rgb(243, 239, 239);
+  width: 1520px;
+  height: 100px;
+justify-content: center;
+  align-content: center;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  height: 80px;
+  width: 100%;
+  background-color:white ;
+  box-shadow: 0px 2px 5px 5px rgb(215, 193, 193);
+  align-items: center;
+}
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 94%;
+  margin: auto auto;
+}
+.navLeft{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navLeft .logo2 img{
+  width: 100px;
+}
+.navLeft .logo1 {
+    width: 30px;
+}
+.navMid{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navMid .searchBar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(232, 232, 239);
+  width: 500px;
+  height: 30px;
+}
+.navMid .searchBar input{
+width: 100%;
+height: 100%;
+background-color: inherit;
+border: 0;
+outline: none;
+align-items: center;
+justify-content: center;
+font-size: 15px;
+}
+.navMid .searchBar .searchIcon{
+  width: 60px;
+  height: 30px;
+  background-color: rgb(159, 156, 156);
+  align-items: center;
+  justify-content: center;
+  color: rgb(98, 96, 96);
+}
+.navRight{
+  display: flex;
+ align-items: center;
+  justify-content: right;
+  column-gap: 6px;
+}
+ .navRight .navMenu{
+ width: 80px;
+text-align: center;
+}
+.navRight .navMenu i{
+  font-size: 22px;
+  color: gray;
+}
+.navRight .navMenu img{
+    width: 20px;
+  font-size: 22px;
+  color: gray;
+}
+

@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: rgb(243, 239, 239);
+  width: 1500px;
+  height: 100px;
+justify-content: center;
+  align-content: center;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  height: 60px;
+  width: 100%;
+  background-color:white ;
+  box-shadow: 0px 2px 5px 5px rgb(215, 193, 193);
+}
+nav{
+  display: flex;
+    justify-content: space-between;
+  align-items: center;
+    width: 94%;
+
+}
+.navLeft{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navLeft .logo img{
+ width: 80px;
+}
+.navLeft  .searchIcon{
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+color: rgb(124, 118, 118);
+background-color: rgb(229, 226, 226);
+text-align: center;
+}
+.navMid{
+     display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navMid .navMenu{
+  width: 100px;
+}
+.navMid .navMenu i{
+  font-size: 22px;
+  color: gray;
+}
+.navMid .navMenu img{
+  width: 32px;
+      color: gray; 
+}
+.navRight{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ .navRight .navMenu{
+  width: 50px;
+}
+.navRight .navMenu i{
+  font-size: 22px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+color: rgb(124, 118, 118);
+background-color: rgb(214, 210, 210);
+text-align: center;
+
+  color: gray;
+}
+.navRight .navMenu img{
+    width: 30px;
+  height: 30px;
+  width: 22px;
+  background-color: rgb(214, 210, 210);
+    color: gray;
+}
+
+
+
+

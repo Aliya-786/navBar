@@ -1,0 +1,37 @@
+body,
+html {
+    box-sizing: border-box;
+    padding: 50px;
+    margin: 50px 200px;
+    background-color: rgb(227, 208, 208);
+}
+.grid-container{
+    display: flex;
+    display: grid;
+    height: 300px;
+    gap: 20px;
+    width: 500px;
+text-align: center;
+}
+
+.i7{
+    background-color:red;
+    padding: 40px;
+    grid-column-start: 1;
+grid-column-end: 3;  
+  }
+.i8{
+    background-color:blue;
+        padding: 125px;
+        grid-column-start: 3;
+grid-row-start: 1;
+grid-row-end: 3; }
+.i9{
+       background-color:burlywood;
+           padding: 60px;
+          }
+.i10{
+       background-color:blueviolet;
+           padding: 60px;
+
+             }

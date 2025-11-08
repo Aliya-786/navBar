@@ -1,0 +1,90 @@
+body,
+html {
+    box-sizing: border-box;
+    padding: 50px;
+    margin: 20px auto;
+    background-color: rgb(227, 208, 208);
+}
+.grid{
+    display: grid;
+     grid-template-columns: 200px 200px 200px; 
+      grid-template-columns: auto auto auto ; 
+    row-gap: 10px;
+    column-gap: 20px;
+    align-content: center;
+            grid-template-columns: 200px 200px 200px 200px 200px 200px ;
+            grid-template-columns: repeat(auto-fit,minmax(100,1fr));
+}
+.ia{
+    background-color:blue;
+               padding: 30px;
+
+}
+.ib{
+       background-color:burlywood;
+                      padding: 30px;
+}
+.ic{
+       background-color:blueviolet;
+                      padding: 30px;
+}
+.id{
+       background-color:brown;
+                      padding: 30px;
+}
+.ie{
+       background-color:yellow;
+                      padding: 30px;
+}
+.if{
+    background-color:red;             
+     padding: 30px;
+}
+.ig{
+    background-color:blue;
+                   padding: 30px;
+}
+.ih{
+       background-color:burlywood;
+                      padding: 30px;
+          }
+.ii{
+       background-color:blueviolet;
+                      padding: 30px;
+  }
+.ij{
+    background-color:red;
+                   padding: 30px;
+   }
+.ik{
+    background-color:blue;
+                   padding: 30px;
+}
+.il{
+       background-color:burlywood;
+                      padding: 30px;
+          }
+.im{
+       background-color:blueviolet;
+                      padding: 30px;
+             }
+.in{
+       background-color:blueviolet;
+                        padding: 30px;
+}
+.io{
+    background-color:red;
+                  padding: 30px;
+ }
+.ip{
+    background-color:blue;
+               padding: 30px;
+}
+.iq{
+       background-color:burlywood;
+                        padding: 30px;
+ }
+.ir{
+       background-color:rebeccapurple;
+                        padding: 30px;
+ }

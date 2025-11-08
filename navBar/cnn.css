@@ -1,0 +1,62 @@
+* {
+  margin: 3px;
+  padding: auto;
+  box-sizing: border-box;
+  font-family:sans-serif;
+}
+
+body {
+  display: flex;
+  background-color: rgb(243, 239, 239);
+  width: 1500px;
+  height: 100px;
+justify-content: center;
+  align-content: center;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  height: 70px;
+  width: 100%;
+  background-color:rgb(14, 1, 1) ;
+}
+nav{
+  display: flex;
+  color: rgb(246, 249, 252);
+    justify-content: space-between;
+  align-items: center;
+  width: 94%;
+}
+.navLeft{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.navLeft .logo img{
+ width: 50px;
+}
+.navLeft .con{
+ display: flex;
+align-items: center;
+justify-content: center;
+ width: 80px;
+}
+.navRight{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ .navRight .navMenu{
+  width: 40px;
+color: white;
+}
+.navRight .navMenu i{
+  font-size: 20px;
+  color: rgb(247, 235, 235);
+  background-color: black;
+}
+.navRight .navMenu p{
+justify-content: center;
+}
+

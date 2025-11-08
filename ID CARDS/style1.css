@@ -1,0 +1,23 @@
+/* *, body, html{
+    box-sizing : border-box;
+    padding: 50px;
+    margin: 50px;
+} */
+h1{
+    text-align: left;
+}
+body{
+    background-color: rgb(205, 152, 152);
+}
+section{
+    text-align: center;
+}
+.product-info{
+    text-align: left;
+}
+h3{
+    text-align: center ;
+}
+footer{
+    text-align: right;
+}

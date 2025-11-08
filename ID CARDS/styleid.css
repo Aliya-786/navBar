@@ -1,0 +1,190 @@
+*,
+body,
+html {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+font-family:  sans-serif;}
+
+.box {
+    background-color: greenyellow;
+    width: 200px;
+    height: 100px;
+     padding: 10px; 
+    margin: 20px;
+    border-top: 8px solid red;
+    border-bottom: 9px solid black;
+    border-left: 8px solid blueviolet;
+    border-right: 8px solid brown;
+
+    /* padding-left: 20px;
+padding-right: 30px;
+padding-top: 40px;
+padding-bottom: 50px; */
+    /* shorthand property */
+    padding: 30px 0 0 50px;
+    margin: 40px 30px 50px 20px;
+    border-radius: 90%;
+}
+h2{
+    text-align: center;
+}
+
+.card {
+    background-color: #fddd9b;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px red;
+    padding: 15px;
+    margin: 15px;
+    width: fit-content;
+}
+
+.card:hover {
+    background-color:magenta;
+}
+
+.button { 
+    width: 120px;
+    height: 30px;
+    margin-top: 10px;
+    background-color: red;
+    border: 0;
+    color: #ffff;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.button:hover {
+    background-color: darkorange;
+    color: black;
+}
+
+.card img {
+    border-radius: 10px;
+}
+.card1{
+    background-color: deeppink;
+background-size: 200px ;
+padding: 100px;
+    margin: 10px;
+    width: fit-content;
+    border-radius: 10%;
+    padding-left: 90px;
+    padding-top: 3%;
+}
+.size{
+    width: 250px;
+    height: 250px;
+     padding: 1px; 
+    margin: 1px;
+        border-radius: 90%;
+        background-color: blanchedalmond;
+        
+}
+p{
+    text-align: center;
+}
+header{
+    text-align: center;
+}
+.hw{
+    width: 250px;
+    height: 30px;
+    margin-top: 10px;
+    background-color:firebrick;
+    border: 0;
+    color: #ffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hw:hover {
+    background-color: goldenrod;
+    color: white;
+}
+ .card2{
+    background-color: black;
+background-size: 200px ;
+padding: 100px;
+    margin: 10px;
+    width: fit-content;
+    border-radius: 10%;
+    padding-left: 90px;
+    padding-top: 3%;
+}
+h3{
+    color: aliceblue;
+}
+header{
+    color: aliceblue;
+}
+  .bh{
+    width: 12cm;
+    height: 6cm;
+
+  } 
+.date{
+    color: chocolate;
+}
+.vp{
+    width: 450px;
+    height: 30px;
+    margin-top: 10px;
+    background-color:firebrick;
+    border: 0;
+    color: #ffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hw:hover {
+    background-color: goldenrod;
+    color: white;
+} 
+.im{
+    width: 10cm;
+    height: 10cm;
+}
+.contact-container{
+    background-color: gold;
+    width: 650px;
+    height: 350px;
+     padding: 10px; 
+    margin: 20px;
+        border-radius: 5%;
+        text-align: center;
+
+}
+h1{
+    background-color:beige;
+}
+.coffee{
+background-color: chocolate;
+    width: 650px;
+    height: 450px;
+     padding: 10px; 
+    margin: 20px;
+        border-radius: 5%;
+        text-align: center;
+
+}
+.ih{
+    color: blue;
+    font-size: 140%;
+}
+.mi{ 
+    width: 220px;
+    height: 30px;
+    margin-top: 10px;
+    background-color: red;
+    border: 0;
+    color: #ffff;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.mi:hover {
+    background-color: darkorange;
+    color: black;
+}
+
